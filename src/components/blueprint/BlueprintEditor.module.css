@@ -1,0 +1,131 @@
+.container {
+    animation: fadeIn var(--transition-base) ease-out;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    margin-bottom: var(--space-4);
+}
+
+.headerInfo {
+    flex: 1;
+}
+
+.titleInput {
+    font-size: var(--text-2xl);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    background: transparent;
+    border: none;
+    padding: var(--space-2);
+    width: 100%;
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+}
+
+.titleInput:hover,
+.titleInput:focus {
+    background: var(--color-bg-tertiary);
+    outline: none;
+}
+
+.descriptionRow {
+    margin-bottom: var(--space-6);
+}
+
+.workspace {
+    display: flex;
+    gap: var(--space-6);
+    min-height: calc(100vh - 250px);
+}
+
+.canvas {
+    flex: 1;
+    background: var(--color-bg-secondary);
+    border: 2px dashed var(--color-border);
+    border-radius: var(--radius-xl);
+    display: flex;
+    flex-direction: column;
+    transition: all var(--transition-fast);
+}
+
+.canvasOver {
+    border-color: var(--color-primary);
+    background: var(--color-primary-light);
+}
+
+.canvasHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-4) var(--space-6);
+    border-bottom: 1px solid var(--color-border);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+}
+
+.fieldCount {
+    background: var(--color-bg-tertiary);
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-full);
+}
+
+.canvasContent {
+    flex: 1;
+    padding: var(--space-6);
+    position: relative;
+    overflow: auto;
+    min-height: 400px;
+}
+
+.canvasEmpty {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
+    text-align: center;
+}
+
+.dragPreview {
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-primary);
+    color: white;
+    border-radius: var(--radius-md);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    box-shadow: var(--shadow-lg);
+}
+
+.fieldForm {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.checkboxLabel {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+}
+
+.checkboxLabel input {
+    width: 16px;
+    height: 16px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

@@ -1,0 +1,14 @@
+.actions {
+    display: flex;
+    gap: var(--space-3);
+}
+
+.completed {
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--color-success);
+}
+
+.revokedText {
+    color: var(--color-danger);
+}

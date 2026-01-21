@@ -1,0 +1,84 @@
+.field {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-bg-tertiary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    cursor: grab;
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+    min-width: 250px;
+}
+
+.field:hover {
+    border-color: var(--color-border-light);
+}
+
+.field.selected {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.field.dragging {
+    cursor: grabbing;
+    opacity: 0.8;
+    box-shadow: var(--shadow-lg);
+}
+
+.dragHandle {
+    color: var(--color-text-muted);
+    display: flex;
+    align-items: center;
+    cursor: grab;
+}
+
+.fieldIcon {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-primary-light);
+    border-radius: var(--radius-sm);
+    color: var(--color-primary);
+}
+
+.fieldInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.fieldLabel {
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--color-text-primary);
+}
+
+.required {
+    color: var(--color-danger);
+    margin-left: var(--space-1);
+}
+
+.fieldType {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+    text-transform: capitalize;
+}
+
+.actions {
+    display: flex;
+    gap: var(--space-1);
+}
+
+.actions button {
+    padding: var(--space-1);
+    color: var(--color-text-muted);
+}
+
+.actions button:hover {
+    color: var(--color-text-primary);
+}
